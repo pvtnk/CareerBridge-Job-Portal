@@ -1,0 +1,16 @@
+:root {
+  --jp-primary: #2563eb;
+  --jp-primary-dark: #1d4ed8;
+  --jp-primary-soft: #eff6ff;
+  --jp-secondary: #0f172a;
+  --jp-muted: #64748b;
+  --jp-surface: #ffffff;
+  --jp-bg: #f8fafc;
+  --jp-border: #e2e8f0;
+  --jp-success: #16a34a;
+  --jp-warning: #d97706;
+  --jp-danger: #dc2626;
+  --jp-radius: 0.75rem;
+  --jp-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --jp-shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+}

@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+frontend/dist/
+
+# Environment files (keep .env.example templates)
+.env
+.env.*
+.env.local
+backend/.env
+frontend/.env
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+backend/*.db
+backend/instance/
+.pytest_cache/
+
+# Uploaded resumes & uploads directory (keep directory placeholder)
+backend/uploads/*
+!backend/uploads/resumes/
+backend/uploads/resumes/*
+!backend/uploads/resumes/.gitkeep
+
+# Logs & OS / IDE
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

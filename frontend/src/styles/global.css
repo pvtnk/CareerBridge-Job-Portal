@@ -1,0 +1,90 @@
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--jp-bg);
+  color: var(--jp-secondary);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1 0 auto;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+  color: #ffffff;
+  border-radius: 1rem;
+}
+
+.jp-card {
+  background-color: var(--jp-surface);
+  border: 1px solid var(--jp-border);
+  border-radius: var(--jp-radius);
+  box-shadow: var(--jp-shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.jp-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--jp-shadow-md);
+  border-color: #cbd5e1;
+}
+
+.skill-chip {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--jp-primary-dark);
+  background-color: var(--jp-primary-soft);
+  border-radius: 999px;
+}
+
+.filter-sidebar {
+  position: sticky;
+  top: 4.5rem;
+}
+
+@media (max-width: 991.98px) {
+  .filter-sidebar {
+    position: static;
+  }
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--jp-primary) !important;
+  font-weight: 600;
+}
+
+.stat-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.navbar-brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 0.5rem;
+  background-color: var(--jp-primary);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.bg-purple-subtle {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+  border-color: #d8b4fe !important;
+}
